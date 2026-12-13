@@ -10,12 +10,14 @@ def parse_input(user_input):
     return command, args
 
 def main():
+    contacts = {}
+
     print("Welcome to the assistant bot!")
 
     while True:
         user_input = input("Enter a command: ")
 
-        if user_input.strip().lower() in ["close", "exit"]:
+        if command in ["close", "exit"] and not args:
             print("Good bye!")
             break
 
