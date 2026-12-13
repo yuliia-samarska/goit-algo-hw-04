@@ -10,9 +10,10 @@ def parse_input(user_input):
     return command, args
 
 def main():
-    contacts = {}
 
     print("Welcome to the assistant bot!")
+
+    contacts = {}
 
     while True:
         user_input = input("Enter a command: ")
