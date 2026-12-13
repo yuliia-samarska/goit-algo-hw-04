@@ -7,6 +7,9 @@ def main():
         if user_input.strip().lower() in ["close", "exit"]:
             print("Good bye!")
             break
-        
+
+        elif user_input.strip().lower() == "hello":
+            print("How can I help you?")
+            
 if __name__ == "__main__":
     main()
