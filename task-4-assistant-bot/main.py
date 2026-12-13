@@ -10,6 +10,9 @@ def main():
 
         elif user_input.strip().lower() == "hello":
             print("How can I help you?")
-            
+
+        else:
+            print("Invalid command.")
+
 if __name__ == "__main__":
     main()
