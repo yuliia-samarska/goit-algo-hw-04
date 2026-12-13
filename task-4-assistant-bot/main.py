@@ -9,6 +9,16 @@ def parse_input(user_input):
 
     return command, args
 
+def add_contact(args, contacts):
+    if len(args) != 2:
+        return "Invalid command."
+
+    name, phone = args
+
+    contacts[name] = phone
+
+    return "Contact added."
+
 def main():
 
     print("Welcome to the assistant bot!")
