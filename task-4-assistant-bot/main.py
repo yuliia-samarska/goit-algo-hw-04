@@ -19,6 +19,13 @@ def add_contact(args, contacts):
 
     return "Contact added."
 
+def find_contact_key(name, contacts):
+    for saved_name in contacts:
+        if saved_name.casefold() == name.casefold():
+            return saved_name
+
+    return None
+
 def main():
     
     print("Welcome to the assistant bot!")
