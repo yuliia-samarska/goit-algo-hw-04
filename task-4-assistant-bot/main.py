@@ -66,6 +66,9 @@ def main():
         elif command == "add":
             print(add_contact(args, contacts))
 
+        elif command == "change":
+            print(change_contact(args, contacts))
+
         else:
             print("Invalid command.")
 
