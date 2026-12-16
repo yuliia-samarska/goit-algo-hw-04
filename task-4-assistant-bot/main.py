@@ -9,6 +9,7 @@ def parse_input(user_input):
 
     return command, args
 
+
 def add_contact(args, contacts):
     if len(args) != 2:
         return "Invalid command."
@@ -19,12 +20,30 @@ def add_contact(args, contacts):
 
     return "Contact added."
 
+
 def find_contact_key(name, contacts):
     for saved_name in contacts:
         if saved_name.casefold() == name.casefold():
             return saved_name
 
     return None
+
+
+def change_contact(args, contacts):
+    if len(args) != 2:
+        return "Invalid command."
+
+    name, phone = args
+
+    existing_name = find_contact_key(name, contacts)
+
+    if existing_name is None:
+        return "Contact not found."
+
+    contacts[existing_name] = phone
+
+    return "Contact updated."
+
 
 def main():
     
