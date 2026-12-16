@@ -43,6 +43,7 @@ def change_contact(args, contacts):
     contacts[existing_name] = phone
 
     return "Contact updated."
+    
 
 def show_phone(args, contacts):
     if len(args) != 1:
@@ -56,6 +57,19 @@ def show_phone(args, contacts):
         return "Contact not found."
 
     return contacts[existing_name]
+
+
+def show_all(contacts):
+    if not contacts:
+        return "No contacts saved."
+
+    result = []
+
+    for name, phone in contacts.items():
+        result.append(f"{name}: {phone}")
+
+    return "\n".join(result)
+
 
 def main():
     
@@ -83,6 +97,9 @@ def main():
 
         elif command == "phone":
             print(show_phone(args, contacts))
+
+        elif command == "all" and not args:
+            print(show_all(contacts))
 
         else:
             print("Invalid command.")
