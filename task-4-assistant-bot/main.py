@@ -37,6 +37,9 @@ def main():
         elif command == "hello" and not args:
             print("How can I help you?")
 
+        elif command == "add":
+            print(add_contact(args, contacts))
+
         else:
             print("Invalid command.")
 
