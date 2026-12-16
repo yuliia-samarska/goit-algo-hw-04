@@ -44,6 +44,18 @@ def change_contact(args, contacts):
 
     return "Contact updated."
 
+def show_phone(args, contacts):
+    if len(args) != 1:
+        return "Invalid command."
+
+    name = args[0]
+
+    existing_name = find_contact_key(name, contacts)
+
+    if existing_name is None:
+        return "Contact not found."
+
+    return contacts[existing_name]
 
 def main():
     
@@ -68,6 +80,9 @@ def main():
 
         elif command == "change":
             print(change_contact(args, contacts))
+
+        elif command == "phone":
+            print(show_phone(args, contacts))
 
         else:
             print("Invalid command.")
