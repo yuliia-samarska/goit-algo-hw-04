@@ -20,7 +20,7 @@ def add_contact(args, contacts):
     return "Contact added."
 
 def main():
-
+    
     print("Welcome to the assistant bot!")
 
     contacts = {}
@@ -34,7 +34,7 @@ def main():
             print("Good bye!")
             break
 
-        elif user_input.strip().lower() == "hello":
+        elif command == "hello" and not args:
             print("How can I help you?")
 
         else:
